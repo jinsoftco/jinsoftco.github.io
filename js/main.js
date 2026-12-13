@@ -4,59 +4,41 @@ const translations = {
   en: {
     "nav.about": "About",
     "nav.products": "Products",
-    "nav.portfolio": "Portfolio",
     "nav.contact": "Contact",
 
-    "hero.eyebrow": "Software Company",
-    "hero.title": "We build software that makes<br>work and life easier",
-    "hero.sub": "Jinsoft plans, builds and runs its own software products — easy to use and built to last.",
+    "hero.title": "Software that lowers<br>the language barrier on your screen",
+    "hero.sub": "JinSoft builds software that anyone can use easily and that runs safely on your own PC.",
     "hero.cta1": "See products",
     "hero.cta2": "Contact us",
 
-    "about.eyebrow": "About",
     "about.title": "About us",
     "about.lead": "We believe good software makes complex things simple.",
-    "about.body": "Jinsoft starts from the real problems people face. We start small, improve fast, and keep updating our products long after launch, growing together with our users.",
+    "about.body": "JinSoft starts from the real problems people face, and builds and runs its own products. We start small, improve fast, and keep refining our products with user feedback long after launch.",
     "about.v1.title": "User first",
     "about.v1.body": "We look at the user's problem before the feature list.",
-    "about.v2.title": "Continuous improvement",
-    "about.v2.body": "Launch is only the start; feedback keeps shaping the product.",
-    "about.v3.title": "Reliable quality",
-    "about.v3.body": "We build products that run stably and securely.",
+    "about.v2.title": "Privacy by design",
+    "about.v2.body": "We design our software so your data stays on your PC.",
+    "about.v3.title": "Continuous improvement",
+    "about.v3.body": "Launch is only the start; feedback keeps shaping the product.",
 
-    "products.eyebrow": "Products",
     "products.title": "Products",
-    "products.sub": "Products that Jinsoft builds and runs itself.",
-    "products.p1.name": "Product A",
-    "products.p1.body": "Add a one- or two-line description of Product A and the problem it solves.",
-    "products.p2.name": "Product B",
-    "products.p2.body": "Add a one- or two-line description of Product B, its key features or audience.",
-    "products.p3.name": "Product C",
-    "products.p3.body": "Add a one- or two-line description of Product C. Link to it if it is a web service.",
+    "product.badge.ea": "Early Access",
+    "product.desc": "Reads the text in games, videos and apps and shows the translation right on top of it. Translation runs on your own PC with an included AI model, so there is no sign-up or API key, and the text on your screen never leaves your PC.",
+    "product.cta": "View on Steam",
+    "product.f1.title": "AI translation that stays on your PC",
+    "product.f1.body": "Capture, text recognition and translation all run on your PC, so translation works without an internet connection.",
+    "product.f2.title": "Translations that fit your game",
+    "product.f2.body": "Capture a whole monitor, a program window or a selected area, and get a fresh translation automatically when the screen changes.",
+    "product.f3.title": "Refine translations yourself",
+    "product.f3.body": "Fix misread text or translations, and keep the wording you want with sentence and word dictionaries.",
+    "product.f4.title": "Made to run alongside your games",
+    "product.f4.body": "Automatic game detection, automatic load control and hotkeys, with an interface in 31 languages.",
 
-    "portfolio.eyebrow": "Portfolio",
-    "portfolio.title": "Portfolio",
-    "portfolio.sub": "Work we have shipped and run so far.",
-    "portfolio.w1.title": "Project 1",
-    "portfolio.w1.body": "Add a project description.",
-    "portfolio.w2.title": "Project 2",
-    "portfolio.w2.body": "Add a project description.",
-    "portfolio.w3.title": "Project 3",
-    "portfolio.w3.body": "Add a project description.",
-    "portfolio.w4.title": "Project 4",
-    "portfolio.w4.body": "Add a project description.",
-
-    "contact.eyebrow": "Contact",
     "contact.title": "Contact",
     "contact.sub": "Product questions and partnership proposals are all welcome.",
-    "contact.email": "Email",
-    "contact.address": "Address",
-    "contact.addressValue": "Enter your address",
-    "contact.phone": "Phone",
     "contact.cta": "Send an email",
 
-    "footer.ceo": "CEO",
-    "footer.biz": "Business Reg. No."
+    "footer.ceo": "CEO 김진섭"
   }
 };
 
@@ -121,7 +103,7 @@ if ("IntersectionObserver" in window) {
   }, { rootMargin: "-45% 0px -50% 0px" });
   document.querySelectorAll("section[id]").forEach(s => sectionObserver.observe(s));
 
-  const revealTargets = document.querySelectorAll(".section-head, .about-grid, .card, .work, .contact-item");
+  const revealTargets = document.querySelectorAll(".section-head, .about-grid, .product, .features li, .contact");
   const revealObserver = new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
